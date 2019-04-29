@@ -1,2 +1,0 @@
-* Course Addenda
-* Course Notes
