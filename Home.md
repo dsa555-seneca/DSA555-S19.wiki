@@ -1,3 +1,4 @@
+[Course Addenda](https://github.com/dsa555-seneca/DSA555-S19/wiki/Course-Addenda)
 * Course Addenda 
 * Course Notes
 
