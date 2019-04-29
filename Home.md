@@ -1,5 +1,4 @@
-* Course Addenda
-* Course Notes
+* * Course Notes
 
 ## Labs
 
