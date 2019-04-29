@@ -1,1 +1,2 @@
-Welcome to the DSA555-S19 wiki!
+* Course Addenda
+* Course Notes
