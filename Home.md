@@ -1,7 +1,7 @@
 * Course Addenda
 * Course Notes
 
-# Labs
+## # Labs
 
 * Lab 0
 * Lab 1
